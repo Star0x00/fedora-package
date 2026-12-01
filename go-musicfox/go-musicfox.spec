@@ -1,4 +1,4 @@
-# go-musicfox, tracking the upstream v5.1.0 release tag.
+# go-musicfox, tracking the upstream v5.2.1 release tag.
 #
 # Built with the upstream "enable_global_hotkey,purego" tags. The purego tag
 # selects the CGo-free X11 global-hotkey backend, so no X11/Xtst development
@@ -9,7 +9,7 @@
 %global debug_package %{nil}
 
 Name:           go-musicfox
-Version:        5.1.0
+Version:        5.2.1
 Release:        1%{?dist}
 Summary:        Terminal music player for NetEase Cloud Music
 
@@ -28,10 +28,10 @@ go-musicfox is a terminal client for NetEase Cloud Music, written in Go.
 It offers playlists, daily recommendations, search, lyrics, global hotkeys
 and a music-player UI in the terminal.
 
-This package tracks the upstream v5.1.0 release tag.
+This package tracks the upstream v5.2.1 release tag.
 
 %prep
-# GitHub tag archives extract into go-musicfox-5.1.0/
+# GitHub tag archives extract into go-musicfox-5.2.1/
 %autosetup -n go-musicfox-%{version}
 
 %build

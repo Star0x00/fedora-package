@@ -11,7 +11,7 @@
 # upstream but balloon to ~1.5 GiB per family, so TTC is the only sane choice.
 
 Name:           sarasa-gothic-fonts
-Version:        1.0.41
+Version:        1.0.44
 Release:        1%{?dist}
 Summary:        A CJK composite font based on Inter, Iosevka and Source Han Sans
 

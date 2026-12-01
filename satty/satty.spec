@@ -1,4 +1,4 @@
-# Satty, tracking the upstream release tag v0.22.0.
+# Satty, tracking the upstream release tag v0.23.0.
 #
 # Rust dependencies are vendored at build time with `cargo vendor`. The COPR
 # project runs with network access enabled, so the crates are fetched during
@@ -7,7 +7,7 @@
 %bcond check 0
 
 Name:           satty
-Version:        0.22.0
+Version:        0.23.0
 Release:        1%{?dist}
 Summary:        Modern screenshot annotation tool
 

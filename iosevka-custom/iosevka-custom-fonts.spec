@@ -4,7 +4,7 @@
 # --jCmd=2 限制并发, 防止 COPR 构建机内存被打爆(每个 job 峰值 >1GB)。
 
 Name:           iosevka-custom-fonts
-Version:        34.8.1
+Version:        34.9.2
 Release:        1%{?dist}
 Summary:        Custom-built Iosevka (Iosevka Star & Iosevka Curly)
 

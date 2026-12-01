@@ -1,5 +1,5 @@
 Name:           waybar
-Version:        0.15.0
+Version:        0.16.0
 Release:        %{autorelease}
 Summary:        Highly customizable Wayland bar for Sway and Wlroots based compositors.
 
