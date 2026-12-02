@@ -13,6 +13,7 @@ BuildRequires:  cargo
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
 BuildRequires:  cmake
+BuildRequires:  nasm
 BuildRequires:  pkgconfig(alsa)
 BuildRequires:  git-core
 BuildRequires:  pkgconfig(openssl)
