@@ -7,6 +7,12 @@
 # Audio input backends are limited to ALSA, PulseAudio and PipeWire, which are
 # the ones Waybar's loadable cava module expects. PortAudio, sndio, JACK and
 # the SDL/ncurses outputs are disabled.
+#
+# Disable LTO: the library embeds shaders/config via inline .incbin asm with
+# paths relative to the source tree, which breaks GCC's LTO wrapper (it
+# assembles from /tmp).
+
+%global _lto_cflags %{nil}
 
 Name:           libcava
 Version:        1.0.0
