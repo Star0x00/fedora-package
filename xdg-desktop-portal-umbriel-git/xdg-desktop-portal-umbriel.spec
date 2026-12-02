@@ -37,7 +37,7 @@ grid for selecting screens and windows.
 %autosetup -n xdg-desktop-portal-umbriel-main
 
 %build
-%meson -Dpicker=enabled
+%meson -Dpicker=true -Dtests=false
 %meson_build
 
 %install
