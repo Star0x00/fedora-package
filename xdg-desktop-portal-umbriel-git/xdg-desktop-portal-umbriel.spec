@@ -21,6 +21,16 @@ BuildRequires:  pkgconfig(wayland-protocols) >= 1.39
 BuildRequires:  pkgconfig(libdrm)
 BuildRequires:  pkgconfig(gbm)
 BuildRequires:  pkgconfig(cairo)
+BuildRequires:  pkgconfig(cairo-ft)
+BuildRequires:  pkgconfig(epoxy)
+BuildRequires:  pkgconfig(fontconfig)
+BuildRequires:  pkgconfig(freetype2)
+BuildRequires:  pkgconfig(harfbuzz)
+BuildRequires:  pkgconfig(pango) >= 1.50
+BuildRequires:  pkgconfig(pangocairo)
+BuildRequires:  pkgconfig(pangoft2)
+BuildRequires:  pkgconfig(wayland-egl)
+BuildRequires:  pkgconfig(xkbcommon)
 BuildRequires:  pkgconfig(tomlplusplus)
 BuildRequires:  pkgconfig(nlohmann_json)
 BuildRequires:  pkgconfig(gtk4) >= 4.12
@@ -48,6 +58,7 @@ grid for selecting screens and windows.
 %doc README.md
 %{_libexecdir}/xdg-desktop-portal-umbriel
 %{_libexecdir}/umbriel-share-picker
+%{_datadir}/xdg-desktop-portal-umbriel/
 %{_datadir}/xdg-desktop-portal/portals/umbriel.portal
 %{_datadir}/xdg-desktop-portal/umbriel-portals.conf
 %{_datadir}/dbus-1/services/org.freedesktop.impl.portal.desktop.umbriel.service
