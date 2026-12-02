@@ -13,12 +13,13 @@ BuildRequires:  gcc-c++
 BuildRequires:  meson >= 0.59.0
 BuildRequires:  scdoc
 BuildRequires:  systemd-rpm-macros
- 
+
 BuildRequires:  pkgconfig(catch2)
 BuildRequires:  pkgconfig(dbusmenu-gtk3-0.4)
 BuildRequires:  pkgconfig(fmt) >= 8.1.1
 BuildRequires:  pkgconfig(gdk-pixbuf-2.0)
 BuildRequires:  pkgconfig(gio-unix-2.0)
+BuildRequires:  pkgconfig(giomm-2.4)
 BuildRequires:  pkgconfig(gtk-layer-shell-0) >= 0.9.0
 BuildRequires:  pkgconfig(gtkmm-3.0)
 BuildRequires:  pkgconfig(jack)
@@ -27,6 +28,7 @@ BuildRequires:  pkgconfig(libevdev)
 BuildRequires:  pkgconfig(libgps)
 BuildRequires:  pkgconfig(libinput)
 BuildRequires:  pkgconfig(libmpdclient)
+BuildRequires:  pkgconfig(mm-glib)
 BuildRequires:  pkgconfig(libnl-3.0)
 BuildRequires:  pkgconfig(libnl-genl-3.0)
 BuildRequires:  pkgconfig(libpipewire-0.3)
@@ -46,7 +48,7 @@ BuildRequires:  pkgconfig(libcava)
 Requires:       libcava
 
 %description
-Highly customizable Wayland bar for Sway and Wlroots based compositors. 
+Highly customizable Wayland bar for Sway and Wlroots based compositors.
 
 %prep
 %autosetup -n Waybar-%{version}
@@ -69,11 +71,11 @@ Highly customizable Wayland bar for Sway and Wlroots based compositors.
 
 %post
 %systemd_user_post %{name}.service
- 
+
 %preun
 %systemd_user_preun %{name}.service
- 
- 
+
+
 %files
 %license LICENSE
 %doc README.md
@@ -86,4 +88,4 @@ Highly customizable Wayland bar for Sway and Wlroots based compositors.
 
 
 %changelog
-%autochangelog 
+%autochangelog
