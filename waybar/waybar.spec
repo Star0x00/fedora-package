@@ -44,8 +44,6 @@ BuildRequires:  pkgconfig(wayland-cursor)
 BuildRequires:  pkgconfig(wayland-protocols)
 BuildRequires:  pkgconfig(wireplumber-0.5)
 BuildRequires:  pkgconfig(xkbregistry)
-BuildRequires:  pkgconfig(libcava)
-Requires:       libcava
 
 %description
 Highly customizable Wayland bar for Sway and Wlroots based compositors.
@@ -56,7 +54,7 @@ Highly customizable Wayland bar for Sway and Wlroots based compositors.
 
 %build
 %meson \
-    -Dcava=enabled  \
+    -Dcava=disabled \
     -Dsndio=disabled
 %meson_build
 
@@ -83,6 +81,8 @@ Highly customizable Wayland bar for Sway and Wlroots based compositors.
 %config(noreplace) %{_sysconfdir}/xdg/%{name}/config.jsonc
 %config(noreplace) %{_sysconfdir}/xdg/%{name}/style.css
 %{_bindir}/%{name}
+# cava/gps are loadable modules since 0.16.0
+%{_libdir}/%{name}/
 %{_mandir}/man5/%{name}*
 %{_userunitdir}/%{name}.service
 
