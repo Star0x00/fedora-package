@@ -64,6 +64,7 @@ by Waybar's cava module.
 %files
 %license LICENSE
 %doc README.md
+%{_libdir}/libcava.so
 %{_libdir}/libcava.so.1*
 %{_includedir}/cava/
 %{_libdir}/pkgconfig/libcava.pc
